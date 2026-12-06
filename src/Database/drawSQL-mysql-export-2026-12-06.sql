@@ -1,0 +1,9 @@
+CREATE TABLE `Cars`(
+    `ID` BIGINT NOT NULL,
+    `Brand` VARCHAR(255) NOT NULL,
+    `Model` VARCHAR(255) NOT NULL,
+    `Year` SMALLINT NOT NULL,
+    `Price` DECIMAL(8, 2) NOT NULL,
+    `Color` VARCHAR(255) NOT NULL,
+    `Km` INT NOT NULL
+);
