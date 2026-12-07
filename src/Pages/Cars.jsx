@@ -3,10 +3,11 @@ import imgCars from '../assets/imgCars.jpg'
 
 function Cars() {
   return (
-    <div>
+    <div className="cars-content">
       <Header image={imgCars} />
 
-      <h1>Cars Page</h1>
+          <h1 className="cars-title">Cars Page</h1>
+
     </div>
   );
 }
