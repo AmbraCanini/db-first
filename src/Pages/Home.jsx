@@ -1,11 +1,15 @@
-import Navbar from "../Components/Navbar";
+import Header from '../Components/Header'
+
+
 
 function Home() {
   return (
+    
     <div>
+      <Header />
       <p>Welcome to the Home Page</p>
-      <Navbar />
     </div>
+
   )
 }
 
