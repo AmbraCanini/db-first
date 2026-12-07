@@ -2,16 +2,19 @@ import Navbar from './Navbar'
 import logoCars from '../assets/logoCars.png'
 import headerHome from '../assets/headerHome.jpg'
 
-function Header() {
+function Header({ children, image = headerHome}) {
   return (
-    <header>
-       < div className="logo">
-            <img src={logoCars} alt="Logo" />
+    <header className="header">
+         <div className="header-image">
+            <img src={image} alt="Header" />
         </div>
-      <Navbar />
-        <div className="header-image">
-            <img src={headerHome} alt="Header" />
+        <div className="header-content">
+            <div className="logo">
+                <img src={logoCars} alt="Logo" />
+            </div>
+            <Navbar />
         </div>
+        {children}
     </header>
   )
 }
