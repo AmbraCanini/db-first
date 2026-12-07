@@ -6,7 +6,7 @@ function Home() {
   return (
     <div className="home-content">
       <Header />
-      <p>Welcome to the Home Page</p>
+      <h1 className="home-title">Find Your Perfect Car</h1>
     </div>
   )
 }
